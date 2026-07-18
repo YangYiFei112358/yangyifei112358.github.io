@@ -1,0 +1,28 @@
+# dependencies
+/node_modules/
+
+# Next.js build output
+/.next/
+/out/
+
+# local tooling
+/.wrangler/
+/coverage/
+
+# draft social card; regenerate after the profile copy is finalized
+/public/og.png
+
+# local environment files
+.env*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
